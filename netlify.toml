@@ -1,0 +1,5 @@
+# Plain static site (HTML, CSS, JavaScript) with no framework or build step.
+# Netlify serves the files in the repository root as they are.
+[build]
+  publish = "."
+  command = ""
